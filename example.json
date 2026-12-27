@@ -1,0 +1,89 @@
+{
+  "departure": "2026-01-01T08:00:00+01:00",
+  "routes": [
+    {
+      "origin": [
+        "West",
+        47,
+        8
+      ],
+      "destination": [
+        "D0",
+        47.2,
+        8.2
+      ],
+      "car_s": 600,
+      "transit_s": 600
+    },
+    {
+      "origin": [
+        "West",
+        47,
+        8
+      ],
+      "destination": [
+        "D1",
+        47.2,
+        8.209999999999999
+      ],
+      "car_s": 600,
+      "transit_s": 1200
+    },
+    {
+      "origin": [
+        "West",
+        47,
+        8
+      ],
+      "destination": [
+        "D2",
+        47.2,
+        8.219999999999999
+      ],
+      "car_s": 600,
+      "transit_s": null
+    },
+    {
+      "origin": [
+        "North",
+        47.06,
+        8
+      ],
+      "destination": [
+        "D3",
+        47.2,
+        8.229999999999999
+      ],
+      "car_s": 600,
+      "transit_s": 1800
+    },
+    {
+      "origin": [
+        "East",
+        47,
+        8.08
+      ],
+      "destination": [
+        "D4",
+        47.2,
+        8.239999999999998
+      ],
+      "car_s": 600,
+      "transit_s": 2400
+    },
+    {
+      "origin": [
+        "Hill",
+        47.06,
+        8.08
+      ],
+      "destination": [
+        "D5",
+        47.2,
+        8.25
+      ],
+      "car_s": 600,
+      "transit_s": null
+    }
+  ]
+}

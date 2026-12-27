@@ -1,0 +1,5 @@
+__pycache__/
+*.zip
+SHA256SUMS.txt
+live.json
+real/

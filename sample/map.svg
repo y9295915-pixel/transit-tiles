@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="529" viewBox="0 0 760 529" font-family="Arial,sans-serif" fill="#183041">
+<rect width="100%" height="100%" fill="#f7fafb"/>
+<text x="32" y="44" font-size="26" font-weight="bold">Transit time / driving time</text>
+<text x="32" y="74">Median by origin · 5 km cells · 2026-01-01T08:00:00+01:00 · North ↑</text>
+<rect x="32" y="94" width="17" height="17" fill="#08695d"/><text x="56" y="108">≤ 1.25×</text>
+<rect x="169" y="94" width="17" height="17" fill="#346997"/><text x="193" y="108">≤ 2×</text>
+<rect x="306" y="94" width="17" height="17" fill="#9d501e"/><text x="330" y="108">≤ 3×</text>
+<rect x="443" y="94" width="17" height="17" fill="#983340"/><text x="467" y="108">> 3×</text>
+<rect x="580" y="94" width="17" height="17" fill="#53626c"/><text x="604" y="108">No itinerary</text>
+<rect x="238.0" y="134" width="138" height="138" fill="#e2eaee"/>
+<rect x="238.0" y="276" width="138" height="138" fill="#e2eaee"/>
+<rect x="380.0" y="134" width="138" height="138" fill="#e2eaee"/>
+<rect x="380.0" y="276" width="138" height="138" fill="#e2eaee"/>
+<g transform="translate(238.0 276)" fill="white" text-anchor="middle"><title>West · SW 47.00000, 8.00000</title><rect width="138" height="138" rx="5" fill="#346997"/><text x="69" y="32" font-size="14">West</text><text x="69" y="79" font-size="28" font-weight="bold">1.50×</text><text x="69" y="112" font-size="14">2/3 found</text></g>
+<g transform="translate(238.0 134)" fill="white" text-anchor="middle"><title>North · SW 47.04497, 8.00000</title><rect width="138" height="138" rx="5" fill="#9d501e"/><text x="69" y="32" font-size="14">North</text><text x="69" y="79" font-size="28" font-weight="bold">3.00×</text><text x="69" y="112" font-size="14">1/1 found</text></g>
+<g transform="translate(380.0 276)" fill="white" text-anchor="middle"><title>East · SW 47.00000, 8.06593</title><rect width="138" height="138" rx="5" fill="#983340"/><text x="69" y="32" font-size="14">East</text><text x="69" y="79" font-size="28" font-weight="bold">4.00×</text><text x="69" y="112" font-size="14">1/1 found</text></g>
+<g transform="translate(380.0 134)" fill="white" text-anchor="middle"><title>Hill · SW 47.04497, 8.06593</title><rect width="138" height="138" rx="5" fill="#53626c"/><text x="69" y="32" font-size="14">Hill</text><text x="69" y="79" font-size="28" font-weight="bold">—</text><text x="69" y="112" font-size="14">0/1 found</text></g>
+<text x="32" y="453" font-size="14">Found = transit itineraries / sampled pairs. Pale cells = unsampled.</text>
+<text x="32" y="478" font-size="14">Missing itineraries excluded from median. Driving estimates omit live traffic.</text>
+<text x="32" y="503" font-size="14">Swiss sampler: transport.opendata.ch · OSRM · © OpenStreetMap contributors</text>
+</svg>
